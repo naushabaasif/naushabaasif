@@ -47,11 +47,11 @@ My interests lie at the intersection of:
 
 ## 📁 Featured Projects
 
-- 🏨 **[StayDesk] https://github.com/DanishTalpur/Hotel-Managment-System-With-Database **: hotel management web app (Flask, SQLAlchemy, SQLite), built with a team. I designed the schema and normalized it to 3NF.
-- 💰 **[Savings Planner] https://github.com/naushabaasif/Savings-Planner **: A Java console application that applies Discrete Mathematical Structures to solve a real-world financial planning problem. The project models monthly savings using Arithmetic Progressions (AP) and Finite Arithmetic Series to help users plan and predict their savings.
-- 🏧 **[Digital ATM] https://github.com/naushabaasif/Digital-ATM**: A simulated ATM (Automated Teller Machine) built in 8086 Assembly Language. It supports PIN-based login, balance inquiry, cash withdrawal, cash deposit, and persistent account storage using DOS file I/O (INT 21h).
-- 🔐 **[Password Strength Validator] https://github.com/naushabaasif/Password-Strength-Validator**: Python based password validation system demonstrating the practical implementation of DFA, PDA, and an interactive graphical interface.
-- 🆘 **[Disaster Relief Resource Allocation System] https://github.com/rohbantariq/disaster-relief-engine-core **: A high-throughput Java disaster allocation engine using custom pointer-linked Data Structures without built-in Java collections. Features a Max-Priority Queue for severity dynamic scheduling, dynamic supply calculations, an in-memory transactional LIFO undo stack, and an interactive Swing GUI for real-time sandbox allocation monitoring.
+- 🏨 **StayDesk: https://github.com/DanishTalpur/Hotel-Managment-System-With-Database**: Hotel Management web app (Flask, SQLAlchemy, SQLite), built with a team. I designed the schema and normalized it to 3NF.
+- 💰 **Savings Planner: https://github.com/naushabaasif/Savings-Planner** : A Java console application that applies Discrete Mathematical Structures to solve a real-world financial planning problem. The project models monthly savings using Arithmetic Progressions (AP) and Finite Arithmetic Series to help users plan and predict their savings.
+- 🏧 **Digital ATM https://github.com/naushabaasif/Digital-ATM**: A simulated ATM (Automated Teller Machine) built in 8086 Assembly Language. It supports PIN-based login, balance inquiry, cash withdrawal, cash deposit, and persistent account storage using DOS file I/O (INT 21h).
+- 🔐 **Password Strength Validator: https://github.com/naushabaasif/Password-Strength-Validator**: Python based password validation system demonstrating the practical implementation of DFA, PDA, and an interactive graphical interface.
+- 🆘 **Disaster Relief Resource Allocation System: https://github.com/rohbantariq/disaster-relief-engine-core** : A high-throughput Java disaster allocation engine using custom pointer-linked Data Structures without built-in Java collections. Features a Max-Priority Queue for severity dynamic scheduling, dynamic supply calculations, an in-memory transactional LIFO undo stack, and an interactive Swing GUI for real-time sandbox allocation monitoring.
 
 Topics
 
@@ -64,7 +64,7 @@ I'd rather understand why a design works than just copy one that does.
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]https://www.linkedin.com/in/naushaba-asif/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)] (https://www.linkedin.com/in/naushaba-asif/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asifnaushaba8@gmail.com)
 
 ## More about me
